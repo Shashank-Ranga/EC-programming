@@ -2,7 +2,7 @@
  * main.h
  *
  *  Created on: Nov 2, 2026
- *      Author: Dixit Chivukula
+ *      Author: Shashank R
  */
 
 #ifndef MAIN_H_
